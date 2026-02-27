@@ -1,0 +1,38 @@
+[project]
+name = "iflow-mcp_zethwang-ai-travel-planner"
+version = "0.1.0"
+description = "AI Travel Planner - Multi-agent travel planning system with MCP support"
+authors = [
+    {name = "ZethWang", email = "your.email@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "agno>=1.2.13",
+    "mcp>=1.6.0",
+    "streamlit>=1.44.1",
+    "google-api-python-client>=2.118.0",
+    "google-auth>=2.28.1",
+    "google-auth-oauthlib>=1.2.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.31.0",
+    "openai>=1.93.0",
+    "fpdf",
+    "google-genai",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+iflow-mcp_zethwang-ai-travel-planner = "iflow_mcp_zethwang_ai_travel_planner.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+sources = { src = "iflow_mcp_zethwang_ai_travel_planner", dest = "iflow_mcp_zethwang_ai_travel_planner" }
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/iflow_mcp_zethwang_ai_travel_planner",
+]

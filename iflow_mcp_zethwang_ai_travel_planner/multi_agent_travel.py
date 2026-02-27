@@ -16,17 +16,17 @@ from agno.models.openai import OpenAIChat
 from agno.models.google import Gemini
 
 # 导入API配置
-from api_config import get_api_key, validate_api_setup
+from iflow_mcp_zethwang_ai_travel_planner.api_config import get_api_key, validate_api_setup
 
 # 导入提示词模块
-from travel_prompts import (
+from iflow_mcp_zethwang_ai_travel_planner.travel_prompts import (
     TRAVEL_MESSAGE_TEMPLATE,
     CONTEXT_MESSAGE_TEMPLATE
 )
 
 # 导入智能体提示词
 try:
-    from travel_prompts import (
+    from iflow_mcp_zethwang_ai_travel_planner.travel_prompts import (
         INFORMATION_COLLECTOR_PROMPT,
         ITINERARY_PLANNER_PROMPT,
         FOLLOW_UP_AGENT_PROMPT,
